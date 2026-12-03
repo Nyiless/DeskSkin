@@ -25,7 +25,7 @@ jobs:
           New-Item -ItemType Directory -Force dist/DeskSkin | Out-Null
           Copy-Item build/Release/DeskSkin.exe dist/DeskSkin/
           Copy-Item -Recurse skins dist/DeskSkin/Skins
-          Copy-Item README.txt dist/DeskSkin/
+          Copy-Item README.md dist/DeskSkin/
 
       - name: Smoke test - launch and confirm it stays running
         shell: pwsh
